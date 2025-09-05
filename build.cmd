@@ -1,0 +1,1 @@
+nuget pack src\libzstd.nuspec -OutputDirectory .\NuGet

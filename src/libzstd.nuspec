@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<package>
+  <metadata>
+    <id>libzstd</id>
+    <version>1.5.7</version>
+    <authors>Muhammad Aladdin</authors>
+
+    <description>Native libzstd binaries for multiple platforms.</description>
+    <tags>zstd;native;compression;zstd-native</tags>
+    <projectUrl>https://github.com/muhamad/libzstd</projectUrl>
+    <repository type="git" url="https://github.com/muhamad/libzstd" />
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <releaseNotes>Packaged libzstd native binaries.</releaseNotes>
+  </metadata>
+
+  <files>
+    <!-- Include everything under runtimes/ -->
+    <file src="runtimes\**\*.*" target="runtimes" />
+  </files>
+</package>
